@@ -1,0 +1,26 @@
+# Skenario 03 - Check-out member (diskon 15%), non-member, tahun kabisat, check-in, penolakan status
+Kode Reservasi   : RSV001
+Status Member    : Member
+Lama Menginap    : 3 malam
+Subtotal         :      Rp1.050.000
+Diskon Member 15%:       -Rp157.500
+TOTAL BAYAR      :        Rp892.500
+Status: Booked -> Checked-Out
+Kode Reservasi   : RSV002
+Status Member    : Non-Member
+Subtotal         :      Rp1.800.000
+(bukan member)
+TOTAL BAYAR      :      Rp1.800.000
+Status: Checked-In -> Checked-Out
+[X] Reservasi RSV001 sudah Checked-Out sebelumnya.
+[X] Reservasi 'RSV999' tidak ditemukan.
+[OK] Andi Pratama berhasil check-in ke kamar 202.
+[X] Reservasi RSV004 berstatus Checked-In, tidak dapat check-in.
+[X] Reservasi RSV006 berstatus Checked-Out, tidak dapat check-in.
+# 28-02-2028 -> 01-03-2028 melewati 29 Februari (kabisat) = 2 malam
+[OK] Reservasi RSV007 berhasil dibuat: Maria Garcia -> kamar 302 (Suite), 2 malam
+Check-In         : 28-02-2028
+Check-Out        : 01-03-2028
+Lama Menginap    : 2 malam
+Diskon Member 15%:       -Rp405.000
+TOTAL BAYAR      :      Rp2.295.000

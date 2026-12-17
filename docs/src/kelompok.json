@@ -1,0 +1,14 @@
+{
+  "_petunjuk": "Isi data di bawah, lalu jalankan: python docs/src/build_laporan.py",
+  "nama_kelompok": "[Nama Kelompok]",
+  "kelas": "IF-49-REG10",
+  "anggota": [
+    {"nim": "[NIM Anggota 1]", "nama": "[Nama Anggota 1]", "peran": "ADT MLL-02, menu Tamu & Kamar"},
+    {"nim": "[NIM Anggota 2]", "nama": "[Nama Anggota 2]", "peran": "ADT BST, menu Jadwal & penelusuran"},
+    {"nim": "[NIM Anggota 3]", "nama": "[Nama Anggota 3]", "peran": "Layanan bisnis, laporan, pengujian"}
+  ],
+  "dosen": "[Nama Dosen Pengampu]",
+  "asisten": "[Nama Asisten Praktikum]",
+  "repo": "https://github.com/[username]/[nama-repository]",
+  "tanggal": "Desember 2026"
+}

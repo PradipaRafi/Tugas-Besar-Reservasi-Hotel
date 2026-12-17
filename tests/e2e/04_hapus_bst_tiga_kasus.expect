@@ -1,0 +1,21 @@
+# Skenario 04 - Hapus node BST: dua anak (root, successor = kembaran RSV005), satu anak, daun
+Node BST 20261201 (RSV001) kasus hapus: Dua Anak
+[OK] Reservasi RSV001 dihapus dari MLL dan BST.
+Node BST 20261128 (RSV003) kasus hapus: Satu Anak
+Node BST 20261120 (RSV006) kasus hapus: Daun
+[X] Reservasi 'RSV999' tidak ditemukan.
+# relasi yang dibatalkan juga hilang dari list relasi MLL
+!RSV001   T001
+!RSV003   T003
+!RSV006   T003
+RSV005   T004    Kenji Tanaka
+In-Order:
+RSV005
+RSV002
+RSV004
+Check-in paling awal (Min) : 01-12-2026 (RSV005)
+Check-in paling akhir (Max): 10-12-2026 (RSV004)
+Tinggi pohon (level)       : 3
+Jumlah node                : 3
+# root baru adalah successor RSV005
+                    20261201 (RSV005)

@@ -1,0 +1,36 @@
+# Skenario 05 - CRUD MLL: insertLast kamar, insertFirst tamu, cari, hitung, cek relasi,
+#               ubah data, hapus child & parent beserta relasi + node BST
+[OK] Kamar 303 (Deluxe) berhasil ditambahkan (insertLast).
+[X] Kamar 101 sudah terdaftar.
+# insertLast: kamar baru berada di urutan terakhir (ke-7)
+7   303       Deluxe
+[OK] Kamar 101 dipesan oleh 2 tamu berbeda dalam 2 reservasi.
+[OK] YA - Andi Pratama BERELASI dengan kamar 202.
+[OK] TIDAK - Andi Pratama tidak memiliki reservasi di kamar 301.
+[OK] Kamar 302 diperbarui: Suite | Rp1.500.000 | Lantai 3
+Status Saat Ini: Ada reservasi aktif
+Jml Tamu Unik  : 1
+[OK] Kamar 101 dihapus beserta 2 relasi reservasi dan 2 node BST.
+[X] Kamar '101' tidak ditemukan.
+Kamar 102 | Standard | Lantai 1
+[OK] Tamu Lina Wijaya berhasil ditambahkan (insertFirst).
+[X] ID T001 sudah terdaftar.
+# insertFirst: tamu baru berada di urutan pertama
+1   T006     Lina Wijaya
+[OK] Data tamu T004 diperbarui: Kenji Tanaka Jr | Jepang | Member
+# RSV001 ikut terhapus bersama kamar 101 -> T001 tinggal 1 reservasi
+[OK] Andi Pratama memesan 1 kamar berbeda dalam 1 reservasi.
+Jml Reservasi   : 1
+[OK] Tamu Budi Santoso (T003) dihapus beserta 1 relasi reservasi dan 1 node BST.
+[X] Tamu 'T003' tidak ditemukan.
+[T006] Lina Wijaya (Indonesia) - Non-Member
+(belum memesan kamar)
+!Budi Santoso
+# sisa node BST: 6 - 2 (kamar 101) - 1 (tamu T003) = 3
+Jumlah node                : 3
+# T004 kini member -> check-out RSV005 mendapat diskon
+Tamu             : Kenji Tanaka Jr (T004)
+Diskon Member 15%:       -Rp105.000
+TOTAL BAYAR      :        Rp595.000
+!RSV003   T003
+!RSV001   T001

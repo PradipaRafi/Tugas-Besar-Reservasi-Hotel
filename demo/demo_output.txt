@@ -1,0 +1,578 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: ==============================================================================
+ [T005] Maria Garcia (Spanyol) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   (belum memesan kamar)
+==============================================================================
+ [T004] Kenji Tanaka (Jepang) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV005   102    Standard  1       01-12-2026  03-12-2026  Booked      
+==============================================================================
+ [T003] Budi Santoso (Indonesia) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV006   101    Standard  1       20-11-2026  23-11-2026  Checked-Out 
+   RSV003   301    Suite     3       28-11-2026  02-12-2026  Checked-In  
+==============================================================================
+ [T002] Sarah Johnson (Australia) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV002   201    Deluxe    2       03-12-2026  06-12-2026  Checked-In  
+==============================================================================
+ [T001] Andi Pratama (Indonesia) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV004   202    Deluxe    2       10-12-2026  12-12-2026  Booked      
+   RSV001   101    Standard  1       01-12-2026  04-12-2026  Booked      
+==============================================================================
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: ==============================================================================
+ Kamar 101 | Standard | Lantai 1 | Rp350.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   RSV006   T003    Budi Santoso        20-11-2026  23-11-2026  Checked-Out 
+   RSV001   T001    Andi Pratama        01-12-2026  04-12-2026  Booked      
+==============================================================================
+ Kamar 102 | Standard | Lantai 1 | Rp350.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   RSV005   T004    Kenji Tanaka        01-12-2026  03-12-2026  Booked      
+==============================================================================
+ Kamar 201 | Deluxe | Lantai 2 | Rp600.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   RSV002   T002    Sarah Johnson       03-12-2026  06-12-2026  Checked-In  
+==============================================================================
+ Kamar 202 | Deluxe | Lantai 2 | Rp650.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   RSV004   T001    Andi Pratama        10-12-2026  12-12-2026  Booked      
+==============================================================================
+ Kamar 301 | Suite | Lantai 3 | Rp1.200.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   RSV003   T003    Budi Santoso        28-11-2026  02-12-2026  Checked-In  
+==============================================================================
+ Kamar 302 | Suite | Lantai 3 | Rp1.350.000/malam
+------------------------------------------------------------------------------
+   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      
+   (belum pernah dipesan)
+==============================================================================
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan:   Check-in paling awal (Min) : 20-11-2026 (RSV006)
+  Check-in paling akhir (Max): 10-12-2026 (RSV004)
+  Tinggi pohon (level)       : 3
+  Jumlah node                : 6
+
+  Bentuk pohon (diputar 90 derajat, kanan di atas):
+                                                            20261210 (RSV004)
+                                        20261203 (RSV002)
+                                                            20261201 (RSV005)
+                    20261201 (RSV001)
+                                        20261128 (RSV003)
+                                                            20261120 (RSV006)
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan:   In-Order:
+------------------------------------------------------------------
+Check-In      Kode        ID Tamu   Kamar     Check-Out     Key
+------------------------------------------------------------------
+20-11-2026    RSV006      T003      101       23-11-2026    20261120
+28-11-2026    RSV003      T003      301       02-12-2026    20261128
+01-12-2026    RSV001      T001      101       04-12-2026    20261201
+01-12-2026    RSV005      T004      102       03-12-2026    20261201
+03-12-2026    RSV002      T002      201       06-12-2026    20261203
+10-12-2026    RSV004      T001      202       12-12-2026    20261210
+------------------------------------------------------------------
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan:   Dari tanggal   (YYYYMMDD):   Sampai tanggal (YYYYMMDD): 
+  Check-in dalam rentang 01-12-2026 s.d. 05-12-2026 (penelusuran BST):
+-----------------------------------------------------------------------------------------
+Check-In    Kode     ID     Nama Tamu           Kamar  Tipe      Check-Out   Status      
+-----------------------------------------------------------------------------------------
+01-12-2026  RSV001   T001   Andi Pratama        101    Standard  04-12-2026  Booked      
+01-12-2026  RSV005   T004   Kenji Tanaka        102    Standard  03-12-2026  Booked      
+03-12-2026  RSV002   T002   Sarah Johnson       201    Deluxe    06-12-2026  Checked-In  
+-----------------------------------------------------------------------------------------
+  Total: 3 reservasi.
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan:   Kode reservasi otomatis : RSV007
+  ID Tamu                 :   Nomor Kamar             :   Tgl Check-In (YYYYMMDD) :   Tgl Check-Out(YYYYMMDD) :   [!] BENTROK: kamar 101 (Standard) sudah dipesan pada rentang 02-12-2026 s.d. 05-12-2026:
+    - RSV001 oleh Andi Pratama (01-12-2026 s.d. 04-12-2026, Booked)
+
+  >> SARAN KAMAR ALTERNATIF (tipe sama / upgrade 1 tingkat) <<
+  Kamar   Tipe      Lantai  Harga/Malam     Keterangan
+  ----------------------------------------------------------
+  202     Deluxe    2       Rp650.000       UPGRADE
+  >> Saran terbaik: kamar 202 (Deluxe). Pesan kamar ini? (y/n):   [OK] Reservasi RSV007 berhasil dibuat: Sarah Johnson -> kamar 202 (Deluxe), 3 malam, estimasi Rp1.950.000.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan:   Kode Reservasi: 
+==================================================
+              STRUK CHECK-OUT HOTEL
+==================================================
+ Kode Reservasi   : RSV001
+ Tamu             : Andi Pratama (T001)
+ Status Member    : Member
+ Kamar            : 101 - Standard (Lantai 1)
+ Check-In         : 01-12-2026
+ Check-Out        : 04-12-2026
+ Lama Menginap    : 3 malam
+--------------------------------------------------
+ Harga/Malam      :        Rp350.000
+ Subtotal         :      Rp1.050.000
+ Diskon Member 15%:       -Rp157.500
+--------------------------------------------------
+ TOTAL BAYAR      :        Rp892.500
+==================================================
+ Status: Booked -> Checked-Out
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan:   Kode Reservasi: 
+==================================================
+              STRUK CHECK-OUT HOTEL
+==================================================
+ Kode Reservasi   : RSV002
+ Tamu             : Sarah Johnson (T002)
+ Status Member    : Non-Member
+ Kamar            : 201 - Deluxe (Lantai 2)
+ Check-In         : 03-12-2026
+ Check-Out        : 06-12-2026
+ Lama Menginap    : 3 malam
+--------------------------------------------------
+ Harga/Malam      :        Rp600.000
+ Subtotal         :      Rp1.800.000
+ Diskon           :              Rp0  (bukan member)
+--------------------------------------------------
+ TOTAL BAYAR      :      Rp1.800.000
+==================================================
+ Status: Checked-In -> Checked-Out
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan:   Kode Reservasi:   Jadwal saat ini: 10-12-2026 s.d. 12-12-2026 (Booked)
+  Check-In baru  (YYYYMMDD):   Check-Out baru (YYYYMMDD):   - Node BST lama 20261210 dihapus (kasus: Daun)
+  - Node BST baru 20261215 disisipkan ulang
+  [OK] Jadwal RSV004 diubah: 10-12-2026 s.d. 12-12-2026  ->  15-12-2026 s.d. 18-12-2026 (3 malam).
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan:   Kode Reservasi yang dibatalkan:   - Node BST 20261201 (RSV001) kasus hapus: Dua Anak
+  [OK] Reservasi RSV001 dihapus dari MLL dan BST.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan:   Check-in paling awal (Min) : 20-11-2026 (RSV006)
+  Check-in paling akhir (Max): 15-12-2026 (RSV004)
+  Tinggi pohon (level)       : 3
+  Jumlah node                : 6
+
+  Bentuk pohon (diputar 90 derajat, kanan di atas):
+                                                            20261215 (RSV004)
+                                        20261203 (RSV002)
+                                                            20261202 (RSV007)
+                    20261201 (RSV005)
+                                        20261128 (RSV003)
+                                                            20261120 (RSV006)
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan:   ID Tamu yang dihapus:   [OK] Tamu Budi Santoso (T003) dihapus beserta 2 relasi reservasi dan 2 node BST.
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: ==============================================================================
+ [T005] Maria Garcia (Spanyol) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   (belum memesan kamar)
+==============================================================================
+ [T004] Kenji Tanaka (Jepang) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV005   102    Standard  1       01-12-2026  03-12-2026  Booked      
+==============================================================================
+ [T002] Sarah Johnson (Australia) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV007   202    Deluxe    2       02-12-2026  05-12-2026  Booked      
+   RSV002   201    Deluxe    2       03-12-2026  06-12-2026  Checked-Out 
+==============================================================================
+ [T001] Andi Pratama (Indonesia) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV004   202    Deluxe    2       15-12-2026  18-12-2026  Booked      
+==============================================================================
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan:   ID Tamu    :   Nomor Kamar:   [OK] YA - Andi Pratama BERELASI dengan kamar 202.
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+============================================================
+  MENU 5 - LAPORAN & STATISTIK HOTEL
+============================================================
+  1. Tipe Kamar Terlaris
+  2. Tamu dengan Total Malam Terbanyak
+  3. Okupansi Kamar per Lantai
+  4. Laporan Lengkap
+  0. Kembali
+  Pilihan: ==========================================================================
+                    LAPORAN STATISTIK HOTEL
+==========================================================================
+
+  [1] TIPE KAMAR PALING SERING DIPESAN
+  ------------------------------------
+  Tipe          Jml Kamar   Jml Pesan
+  ------------------------------------
+  Standard      2           1
+  Deluxe        2           3
+  Suite         2           0
+  ------------------------------------
+  >> Terlaris: Deluxe (3 kali dipesan)
+
+  [2] TAMU DENGAN TOTAL MALAM MENGINAP TERBANYAK
+  --------------------------------------------------------
+  ID      Nama                  Jml Reservasi Total Malam
+  --------------------------------------------------------
+  T005    Maria Garcia          0             0
+  T004    Kenji Tanaka          1             2
+  T002    Sarah Johnson         2             6
+  T001    Andi Pratama          1             3
+  --------------------------------------------------------
+  >> Terbanyak: Sarah Johnson (T002) - 6 malam
+
+  [3] TINGKAT OKUPANSI KAMAR PER LANTAI (reservasi aktif: Booked/Checked-In)
+  ----------------------------------------------------------------------
+  Lantai  Total   Terisi  Okupansi  Grafik
+  ----------------------------------------------------------------------
+  1       2       1         50.0%   [##########..........]
+  2       2       1         50.0%   [##########..........]
+  3       2       0          0.0%   [....................]
+  ----------------------------------------------------------------------
+  >> Okupansi total hotel: 2/6 kamar (33.3%)
+==========================================================================
+
+============================================================
+  MENU 5 - LAPORAN & STATISTIK HOTEL
+============================================================
+  1. Tipe Kamar Terlaris
+  2. Tamu dengan Total Malam Terbanyak
+  3. Okupansi Kamar per Lantai
+  4. Laporan Lengkap
+  0. Kembali
+  Pilihan: 
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

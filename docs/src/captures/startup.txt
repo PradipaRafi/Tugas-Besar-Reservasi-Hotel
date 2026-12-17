@@ -1,0 +1,20 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

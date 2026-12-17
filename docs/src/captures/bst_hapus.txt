@@ -1,0 +1,132 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 3
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 4
+  Kode Reservasi yang dibatalkan: RSV001
+  - Node BST 20261201 (RSV001) kasus hapus: Dua Anak
+  [OK] Reservasi RSV001 dihapus dari MLL dan BST.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 4
+  Kode Reservasi yang dibatalkan: RSV003
+  - Node BST 20261128 (RSV003) kasus hapus: Satu Anak
+  [OK] Reservasi RSV003 dihapus dari MLL dan BST.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 4
+  Kode Reservasi yang dibatalkan: RSV006
+  - Node BST 20261120 (RSV006) kasus hapus: Daun
+  [OK] Reservasi RSV006 dihapus dari MLL dan BST.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 4
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 5
+  Check-in paling awal (Min) : 01-12-2026 (RSV005)
+  Check-in paling akhir (Max): 10-12-2026 (RSV004)
+  Tinggi pohon (level)       : 3
+  Jumlah node                : 3
+
+  Bentuk pohon (diputar 90 derajat, kanan di atas):
+                                                            20261210 (RSV004)
+                                        20261203 (RSV002)
+                    20261201 (RSV005)
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

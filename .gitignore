@@ -1,0 +1,13 @@
+# Hasil kompilasi
+hotel_app
+hotel_app.exe
+*.o
+*.obj
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Hasil test end-to-end (dibuat ulang oleh tests/run_e2e.*)
+tests/output/

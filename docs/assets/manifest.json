@@ -1,0 +1,272 @@
+[
+ {
+  "id": "00_e2e_runner",
+  "file": "docs/assets/shot_00_e2e_runner.png",
+  "judul": "Runner test end-to-end",
+  "w": 1344,
+  "h": 720,
+  "baris": 17,
+  "teks": "== 1. Kompilasi ==\n  [PASS] g++ -Wall -Wextra -std=c++17 (0 error, 0 warning)\n== 2. Cek statis aturan ==\n  [PASS] include hanya <iostream>/<string>/<iomanip>/<cstdlib>/<ctime>; tanpa switch/break/goto\n== 3. Audit I.S./F.S. dan return di dalam loop ==\n  [PASS] audit_kode.py (I.S./F.S., break/return di loop, global, include)\n== 4. Skenario end-to-end ==\n  [PASS] 01_bst_traversal_statistik\n  [PASS] 02_reservasi_bentrok_upgrade\n  [PASS] 03_checkin_checkout_diskon\n  [PASS] 04_hapus_bst_tiga_kasus\n  [PASS] 05_mll_crud_parent_child\n  [PASS] 06_ubah_jadwal_reschedule\n  [PASS] 07_laporan_statistik\n  [PASS] 08_validasi_input_eof\n\nHASIL: 11 lulus, 0 gagal  (output tersimpan di tests\\output\\)"
+ },
+ {
+  "id": "01_startup",
+  "file": "docs/assets/shot_01_startup.png",
+  "judul": "Tampilan awal & keluar program",
+  "w": 1344,
+  "h": 448,
+  "baris": 10,
+  "teks": "************************************************************\n   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data\n   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In\n************************************************************\n   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.\n  ~~ MENU UTAMA ditampilkan kembali ~~\n  Pilihan: 0\n\n  Seluruh memori MLL & BST telah dibebaskan.\n  Terima kasih telah menggunakan Sistem Reservasi Hotel."
+ },
+ {
+  "id": "02_tamu_kamar",
+  "file": "docs/assets/shot_02_tamu_kamar.png",
+  "judul": "Menu 1.4 - Tamu beserta kamarnya",
+  "w": 1344,
+  "h": 1094,
+  "baris": 29,
+  "teks": "  Pilihan: 4\n==============================================================================\n [T005] Maria Garcia (Spanyol) - Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   (belum memesan kamar)\n==============================================================================\n [T004] Kenji Tanaka (Jepang) - Non-Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV005   102    Standard  1       01-12-2026  03-12-2026  Booked      \n==============================================================================\n [T003] Budi Santoso (Indonesia) - Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV006   101    Standard  1       20-11-2026  23-11-2026  Checked-Out \n   RSV003   301    Suite     3       28-11-2026  02-12-2026  Checked-In  \n==============================================================================\n [T002] Sarah Johnson (Australia) - Non-Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV002   201    Deluxe    2       03-12-2026  06-12-2026  Checked-In  \n==============================================================================\n [T001] Andi Pratama (Indonesia) - Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV004   202    Deluxe    2       10-12-2026  12-12-2026  Booked      \n   RSV001   101    Standard  1       01-12-2026  04-12-2026  Booked      \n=============================================================================="
+ },
+ {
+  "id": "03_kamar_tamu",
+  "file": "docs/assets/shot_03_kamar_tamu.png",
+  "judul": "Menu 2.4 - Kamar beserta tamunya",
+  "w": 1344,
+  "h": 1230,
+  "baris": 33,
+  "teks": "  Pilihan: 4\n==============================================================================\n Kamar 101 | Standard | Lantai 1 | Rp350.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   RSV006   T003    Budi Santoso        20-11-2026  23-11-2026  Checked-Out \n   RSV001   T001    Andi Pratama        01-12-2026  04-12-2026  Booked      \n==============================================================================\n Kamar 102 | Standard | Lantai 1 | Rp350.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   RSV005   T004    Kenji Tanaka        01-12-2026  03-12-2026  Booked      \n==============================================================================\n Kamar 201 | Deluxe | Lantai 2 | Rp600.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   RSV002   T002    Sarah Johnson       03-12-2026  06-12-2026  Checked-In  \n==============================================================================\n Kamar 202 | Deluxe | Lantai 2 | Rp650.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   RSV004   T001    Andi Pratama        10-12-2026  12-12-2026  Booked      \n==============================================================================\n Kamar 301 | Suite | Lantai 3 | Rp1.200.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   RSV003   T003    Budi Santoso        28-11-2026  02-12-2026  Checked-In  \n==============================================================================\n Kamar 302 | Suite | Lantai 3 | Rp1.350.000/malam\n------------------------------------------------------------------------------\n   Kode     ID      Nama Tamu           Check-In    Check-Out   Status      \n   (belum pernah dipesan)\n=============================================================================="
+ },
+ {
+  "id": "04_insert_first",
+  "file": "docs/assets/shot_04_insert_first.png",
+  "judul": "Menu 1.1 & 1.6 - Tambah tamu (insertFirst)",
+  "w": 1344,
+  "h": 856,
+  "baris": 22,
+  "teks": "  Pilihan: 1\n  ID Tamu (contoh T006)  : T006\n  Nama                   : Lina Wijaya\n  Kewarganegaraan        : Indonesia\n  Member hotel? (y/n)    : n\n  [OK] Tamu Lina Wijaya berhasil ditambahkan (insertFirst).\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: 1\n  ID Tamu (contoh T006)  : T001\n  [X] ID T001 sudah terdaftar.\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: 6\n----------------------------------------------------------------------\nNo  ID       Nama                      Kewarganegaraan   Member      \n----------------------------------------------------------------------\n1   T006     Lina Wijaya               Indonesia         Non-Member  \n2   T005     Maria Garcia              Spanyol           Member      \n3   T004     Kenji Tanaka              Jepang            Non-Member  \n4   T003     Budi Santoso              Indonesia         Member      \n5   T002     Sarah Johnson             Australia         Non-Member  \n6   T001     Andi Pratama              Indonesia         Member      \n----------------------------------------------------------------------"
+ },
+ {
+  "id": "05_insert_last",
+  "file": "docs/assets/shot_05_insert_last.png",
+  "judul": "Menu 2.1 & 2.7 - Tambah kamar (insertLast)",
+  "w": 1344,
+  "h": 754,
+  "baris": 19,
+  "teks": "  Pilihan: 1\n  Nomor Kamar (contoh 303)          : 303\n  Tipe (1=Standard 2=Deluxe 3=Suite) : 2\n  Harga per malam (Rp)              : 700000\n  Lantai                            : 3\n  [OK] Kamar 303 (Deluxe) berhasil ditambahkan (insertLast).\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 7\n--------------------------------------------------------\nNo  Nomor     Tipe        Harga/Malam       Lantai  \n--------------------------------------------------------\n1   101       Standard    Rp350.000         1       \n2   102       Standard    Rp350.000         1       \n3   201       Deluxe      Rp600.000         2       \n4   202       Deluxe      Rp650.000         2       \n5   301       Suite       Rp1.200.000       3       \n6   302       Suite       Rp1.350.000       3       \n7   303       Deluxe      Rp700.000         3       \n--------------------------------------------------------"
+ },
+ {
+  "id": "06_cari_hitung",
+  "file": "docs/assets/shot_06_cari_hitung.png",
+  "judul": "Menu 1.3 & 1.5 - Cari tamu & hitung kamar",
+  "w": 1344,
+  "h": 550,
+  "baris": 13,
+  "teks": "  Pilihan: 3\n  ID Tamu yang dicari: T003\n  [OK] Ditemukan:\n    ID              : T003\n    Nama            : Budi Santoso\n    Kewarganegaraan : Indonesia\n    Status          : Member\n    Jml Reservasi   : 2\n    Jml Kamar Unik  : 2\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: 5\n  ID Tamu: T001\n  [OK] Andi Pratama memesan 2 kamar berbeda dalam 2 reservasi."
+ },
+ {
+  "id": "07_relasi",
+  "file": "docs/assets/shot_07_relasi.png",
+  "judul": "Menu 2.3, 2.5, 2.6 - Cari kamar, hitung tamu, cek relasi",
+  "w": 1344,
+  "h": 924,
+  "baris": 24,
+  "teks": "  Pilihan: 3\n  Nomor Kamar yang dicari: 202\n  [OK] Ditemukan:\n    Nomor          : 202\n    Tipe           : Deluxe\n    Harga/Malam    : Rp650.000\n    Lantai         : 2\n    Status Saat Ini: Ada reservasi aktif\n    Jml Reservasi  : 1\n    Jml Tamu Unik  : 1\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 5\n  Nomor Kamar: 101\n  [OK] Kamar 101 dipesan oleh 2 tamu berbeda dalam 2 reservasi.\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 6\n  ID Tamu    : T001\n  Nomor Kamar: 202\n  [OK] YA - Andi Pratama BERELASI dengan kamar 202.\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 6\n  ID Tamu    : T001\n  Nomor Kamar: 301\n  [OK] TIDAK - Andi Pratama tidak memiliki reservasi di kamar 301."
+ },
+ {
+  "id": "08_ubah",
+  "file": "docs/assets/shot_08_ubah.png",
+  "judul": "Menu 1.7 & 2.8 - Ubah data tamu & kamar",
+  "w": 1344,
+  "h": 754,
+  "baris": 19,
+  "teks": "  Pilihan: 7\n  ID Tamu yang diubah: T004\n  (kosongkan input untuk mempertahankan data lama)\n  Nama [Kenji Tanaka]: Kenji Tanaka Jr\n  Kewarganegaraan [Jepang]: \n  Member y/n [n]: y\n  [OK] Data tamu T004 diperbarui: Kenji Tanaka Jr | Jepang | Member\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: 0\n  ~~ MENU UTAMA ditampilkan kembali ~~\n  Pilihan: 2\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 8\n  Nomor Kamar yang diubah: 302\n  (kosongkan input untuk mempertahankan data lama)\n  Tipe 1=Standard 2=Deluxe 3=Suite [Suite]: \n  Harga per malam [1350000]: 1500000\n  Lantai [3]: \n  [OK] Kamar 302 diperbarui: Suite | Rp1.500.000 | Lantai 3"
+ },
+ {
+  "id": "09_hapus_parent",
+  "file": "docs/assets/shot_09_hapus_parent.png",
+  "judul": "Menu 1.2 - Hapus tamu beserta relasi",
+  "w": 1344,
+  "h": 1026,
+  "baris": 27,
+  "teks": "  Pilihan: 2\n  ID Tamu yang dihapus: T003\n  [OK] Tamu Budi Santoso (T003) dihapus beserta 2 relasi reservasi dan 2 node BST.\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: 4\n==============================================================================\n [T005] Maria Garcia (Spanyol) - Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   (belum memesan kamar)\n==============================================================================\n [T004] Kenji Tanaka (Jepang) - Non-Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV005   102    Standard  1       01-12-2026  03-12-2026  Booked      \n==============================================================================\n [T002] Sarah Johnson (Australia) - Non-Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV002   201    Deluxe    2       03-12-2026  06-12-2026  Checked-In  \n==============================================================================\n [T001] Andi Pratama (Indonesia) - Member\n------------------------------------------------------------------------------\n   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      \n   RSV004   202    Deluxe    2       10-12-2026  12-12-2026  Booked      \n   RSV001   101    Standard  1       01-12-2026  04-12-2026  Booked      \n=============================================================================="
+ },
+ {
+  "id": "10_hapus_child",
+  "file": "docs/assets/shot_10_hapus_child.png",
+  "judul": "Menu 2.2 - Hapus kamar beserta relasi",
+  "w": 1344,
+  "h": 584,
+  "baris": 14,
+  "teks": "  Pilihan: 2\n  Nomor Kamar yang dihapus: 101\n  [OK] Kamar 101 dihapus beserta 1 relasi reservasi dan 1 node BST.\n  ~~ MENU 2 - KELOLA DATA KAMAR (Child) ditampilkan kembali ~~\n  Pilihan: 7\n--------------------------------------------------------\nNo  Nomor     Tipe        Harga/Malam       Lantai  \n--------------------------------------------------------\n1   102       Standard    Rp350.000         1       \n2   201       Deluxe      Rp600.000         2       \n3   202       Deluxe      Rp650.000         2       \n4   301       Suite       Rp1.200.000       3       \n5   302       Suite       Rp1.350.000       3       \n--------------------------------------------------------"
+ },
+ {
+  "id": "11_traversal",
+  "file": "docs/assets/shot_11_traversal.png",
+  "judul": "Menu 4.1-4.3 - Traversal BST",
+  "w": 1344,
+  "h": 1400,
+  "baris": 38,
+  "teks": "  Pilihan: 1\n  In-Order:\n------------------------------------------------------------------\nCheck-In      Kode        ID Tamu   Kamar     Check-Out     Key\n------------------------------------------------------------------\n20-11-2026    RSV006      T003      101       23-11-2026    20261120\n28-11-2026    RSV003      T003      301       02-12-2026    20261128\n01-12-2026    RSV001      T001      101       04-12-2026    20261201\n01-12-2026    RSV005      T004      102       03-12-2026    20261201\n03-12-2026    RSV002      T002      201       06-12-2026    20261203\n10-12-2026    RSV004      T001      202       12-12-2026    20261210\n------------------------------------------------------------------\n  ~~ MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in) ditampilkan kembali ~~\n  Pilihan: 2\n  Pre-Order:\n------------------------------------------------------------------\nCheck-In      Kode        ID Tamu   Kamar     Check-Out     Key\n------------------------------------------------------------------\n01-12-2026    RSV001      T001      101       04-12-2026    20261201\n28-11-2026    RSV003      T003      301       02-12-2026    20261128\n20-11-2026    RSV006      T003      101       23-11-2026    20261120\n03-12-2026    RSV002      T002      201       06-12-2026    20261203\n01-12-2026    RSV005      T004      102       03-12-2026    20261201\n10-12-2026    RSV004      T001      202       12-12-2026    20261210\n------------------------------------------------------------------\n  ~~ MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in) ditampilkan kembali ~~\n  Pilihan: 3\n  Post-Order:\n------------------------------------------------------------------\nCheck-In      Kode        ID Tamu   Kamar     Check-Out     Key\n------------------------------------------------------------------\n20-11-2026    RSV006      T003      101       23-11-2026    20261120\n28-11-2026    RSV003      T003      301       02-12-2026    20261128\n01-12-2026    RSV005      T004      102       03-12-2026    20261201\n10-12-2026    RSV004      T001      202       12-12-2026    20261210\n03-12-2026    RSV002      T002      201       06-12-2026    20261203\n01-12-2026    RSV001      T001      101       04-12-2026    20261201\n------------------------------------------------------------------"
+ },
+ {
+  "id": "12_statistik",
+  "file": "docs/assets/shot_12_statistik.png",
+  "judul": "Menu 4.5 - Statistik & bentuk BST",
+  "w": 1344,
+  "h": 550,
+  "baris": 13,
+  "teks": "  Pilihan: 5\n  Check-in paling awal (Min) : 20-11-2026 (RSV006)\n  Check-in paling akhir (Max): 10-12-2026 (RSV004)\n  Tinggi pohon (level)       : 3\n  Jumlah node                : 6\n\n  Bentuk pohon (diputar 90 derajat, kanan di atas):\n                                                            20261210 (RSV004)\n                                        20261203 (RSV002)\n                                                            20261201 (RSV005)\n                    20261201 (RSV001)\n                                        20261128 (RSV003)\n                                                            20261120 (RSV006)"
+ },
+ {
+  "id": "13_cari_key",
+  "file": "docs/assets/shot_13_cari_key.png",
+  "judul": "Menu 4.6 - Cari berdasarkan key (kembar)",
+  "w": 1344,
+  "h": 550,
+  "baris": 13,
+  "teks": "  Pilihan: 6\n  Tanggal check-in (YYYYMMDD): 20261201\n------------------------------------------------------------------\nCheck-In      Kode        ID Tamu   Kamar     Check-Out     Key\n------------------------------------------------------------------\n01-12-2026    RSV001      T001      101       04-12-2026    20261201\n01-12-2026    RSV005      T004      102       03-12-2026    20261201\n------------------------------------------------------------------\n  [OK] 2 reservasi check-in pada 01-12-2026.\n  ~~ MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in) ditampilkan kembali ~~\n  Pilihan: 6\n  Tanggal check-in (YYYYMMDD): 20261225\n  [X] Tidak ada reservasi dengan check-in 25-12-2026."
+ },
+ {
+  "id": "14_rentang",
+  "file": "docs/assets/shot_14_rentang.png",
+  "judul": "Menu 4.4 - Check-in pada rentang tanggal",
+  "w": 1344,
+  "h": 958,
+  "baris": 25,
+  "teks": "  Pilihan: 4\n  Dari tanggal   (YYYYMMDD): 20261201\n  Sampai tanggal (YYYYMMDD): 20261205\n\n  Check-in dalam rentang 01-12-2026 s.d. 05-12-2026 (penelusuran BST):\n-----------------------------------------------------------------------------------------\nCheck-In    Kode     ID     Nama Tamu           Kamar  Tipe      Check-Out   Status      \n-----------------------------------------------------------------------------------------\n01-12-2026  RSV001   T001   Andi Pratama        101    Standard  04-12-2026  Booked      \n01-12-2026  RSV005   T004   Kenji Tanaka        102    Standard  03-12-2026  Booked      \n03-12-2026  RSV002   T002   Sarah Johnson       201    Deluxe    06-12-2026  Checked-In  \n-----------------------------------------------------------------------------------------\n  Total: 3 reservasi.\n  ~~ MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in) ditampilkan kembali ~~\n  Pilihan: 4\n  Dari tanggal   (YYYYMMDD): 20270101\n  Sampai tanggal (YYYYMMDD): 20270131\n\n  Check-in dalam rentang 01-01-2027 s.d. 31-01-2027 (penelusuran BST):\n-----------------------------------------------------------------------------------------\nCheck-In    Kode     ID     Nama Tamu           Kamar  Tipe      Check-Out   Status      \n-----------------------------------------------------------------------------------------\n  (tidak ada tamu yang check-in pada rentang tersebut)\n-----------------------------------------------------------------------------------------\n  Total: 0 reservasi."
+ },
+ {
+  "id": "15_bentrok_upgrade",
+  "file": "docs/assets/shot_15_bentrok_upgrade.png",
+  "judul": "Menu 3.1 - Bentrok + saran upgrade",
+  "w": 1344,
+  "h": 652,
+  "baris": 15,
+  "teks": "  Pilihan: 1\n  Kode reservasi otomatis : RSV007\n  ID Tamu                 : T002\n  Nomor Kamar             : 101\n  Tgl Check-In (YYYYMMDD) : 20261202\n  Tgl Check-Out(YYYYMMDD) : 20261205\n  [!] BENTROK: kamar 101 (Standard) sudah dipesan pada rentang 02-12-2026 s.d. 05-12-2026:\n    - RSV001 oleh Andi Pratama (01-12-2026 s.d. 04-12-2026, Booked)\n\n  >> SARAN KAMAR ALTERNATIF (tipe sama / upgrade 1 tingkat) <<\n  Kamar   Tipe      Lantai  Harga/Malam     Keterangan\n  ----------------------------------------------------------\n  202     Deluxe    2       Rp650.000       UPGRADE\n  >> Saran terbaik: kamar 202 (Deluxe). Pesan kamar ini? (y/n): y\n  [OK] Reservasi RSV007 berhasil dibuat: Sarah Johnson -> kamar 202 (Deluxe), 3 malam, estimasi Rp1.950.000."
+ },
+ {
+  "id": "16_bentrok_tipe_sama",
+  "file": "docs/assets/shot_16_bentrok_tipe_sama.png",
+  "judul": "Menu 3.1 - Bentrok + saran tipe sama",
+  "w": 1344,
+  "h": 618,
+  "baris": 15,
+  "teks": "  Pilihan: 1\n  Kode reservasi otomatis : RSV008\n  ID Tamu                 : T004\n  Nomor Kamar             : 301\n  Tgl Check-In (YYYYMMDD) : 20261130\n  Tgl Check-Out(YYYYMMDD) : 20261201\n  [!] BENTROK: kamar 301 (Suite) sudah dipesan pada rentang 30-11-2026 s.d. 01-12-2026:\n    - RSV003 oleh Budi Santoso (28-11-2026 s.d. 02-12-2026, Checked-In)\n\n  >> SARAN KAMAR ALTERNATIF (tipe sama / upgrade 1 tingkat) <<\n  Kamar   Tipe      Lantai  Harga/Malam     Keterangan\n  ----------------------------------------------------------\n  302     Suite     3       Rp1.350.000     Tipe sama\n  >> Saran terbaik: kamar 302 (Suite). Pesan kamar ini? (y/n): n\n  Reservasi dibatalkan oleh pengguna."
+ },
+ {
+  "id": "17_validasi_reservasi",
+  "file": "docs/assets/shot_17_validasi_reservasi.png",
+  "judul": "Menu 3.1 - Validasi reservasi",
+  "w": 1344,
+  "h": 686,
+  "baris": 17,
+  "teks": "  Pilihan: 1\n  Kode reservasi otomatis : RSV007\n  ID Tamu                 : T999\n  Nomor Kamar             : 101\n  Tgl Check-In (YYYYMMDD) : 20261220\n  Tgl Check-Out(YYYYMMDD) : 20261222\n  [X] Tamu dengan ID 'T999' tidak ditemukan.\n  ~~ MENU 3 - TRANSAKSI RESERVASI (Relasi) ditampilkan kembali ~~\n  Pilihan: 1\n  Kode reservasi otomatis : RSV007\n  ID Tamu                 : T001\n  Nomor Kamar             : 101\n  Tgl Check-In (YYYYMMDD) : 20261332\n  [!] Tanggal tidak valid. Gunakan format YYYYMMDD, contoh 20261201.\n  Tgl Check-In (YYYYMMDD) : 20261210\n  Tgl Check-Out(YYYYMMDD) : 20261205\n  [X] Tanggal tidak valid. Pastikan format YYYYMMDD dan check-out > check-in."
+ },
+ {
+  "id": "18_checkin",
+  "file": "docs/assets/shot_18_checkin.png",
+  "judul": "Menu 3.2 - Check-in",
+  "w": 1344,
+  "h": 210,
+  "baris": 3,
+  "teks": "  Pilihan: 2\n  Kode Reservasi: RSV004\n  [OK] Andi Pratama berhasil check-in ke kamar 202."
+ },
+ {
+  "id": "19_checkout_member",
+  "file": "docs/assets/shot_19_checkout_member.png",
+  "judul": "Menu 3.3 - Check-out member (diskon 15%)",
+  "w": 1344,
+  "h": 822,
+  "baris": 21,
+  "teks": "  Pilihan: 3\n  Kode Reservasi: RSV001\n\n==================================================\n              STRUK CHECK-OUT HOTEL\n==================================================\n Kode Reservasi   : RSV001\n Tamu             : Andi Pratama (T001)\n Status Member    : Member\n Kamar            : 101 - Standard (Lantai 1)\n Check-In         : 01-12-2026\n Check-Out        : 04-12-2026\n Lama Menginap    : 3 malam\n--------------------------------------------------\n Harga/Malam      :        Rp350.000\n Subtotal         :      Rp1.050.000\n Diskon Member 15%:       -Rp157.500\n--------------------------------------------------\n TOTAL BAYAR      :        Rp892.500\n==================================================\n Status: Booked -> Checked-Out"
+ },
+ {
+  "id": "20_checkout_nonmember",
+  "file": "docs/assets/shot_20_checkout_nonmember.png",
+  "judul": "Menu 3.3 - Check-out non-member",
+  "w": 1344,
+  "h": 822,
+  "baris": 21,
+  "teks": "  Pilihan: 3\n  Kode Reservasi: RSV002\n\n==================================================\n              STRUK CHECK-OUT HOTEL\n==================================================\n Kode Reservasi   : RSV002\n Tamu             : Sarah Johnson (T002)\n Status Member    : Non-Member\n Kamar            : 201 - Deluxe (Lantai 2)\n Check-In         : 03-12-2026\n Check-Out        : 06-12-2026\n Lama Menginap    : 3 malam\n--------------------------------------------------\n Harga/Malam      :        Rp600.000\n Subtotal         :      Rp1.800.000\n Diskon           :              Rp0  (bukan member)\n--------------------------------------------------\n TOTAL BAYAR      :      Rp1.800.000\n==================================================\n Status: Checked-In -> Checked-Out"
+ },
+ {
+  "id": "21_checkout_ganda",
+  "file": "docs/assets/shot_21_checkout_ganda.png",
+  "judul": "Menu 3.3 - Check-out ganda ditolak",
+  "w": 1344,
+  "h": 210,
+  "baris": 3,
+  "teks": "  Pilihan: 3\n  Kode Reservasi: RSV001\n  [X] Reservasi RSV001 sudah Checked-Out sebelumnya."
+ },
+ {
+  "id": "22_kabisat",
+  "file": "docs/assets/shot_22_kabisat.png",
+  "judul": "Menu 3.1 & 3.3 - Reservasi melewati 29 Februari 2028",
+  "w": 1344,
+  "h": 1128,
+  "baris": 29,
+  "teks": "  Pilihan: 1\n  Kode reservasi otomatis : RSV007\n  ID Tamu                 : T005\n  Nomor Kamar             : 302\n  Tgl Check-In (YYYYMMDD) : 20280228\n  Tgl Check-Out(YYYYMMDD) : 20280301\n  [OK] Reservasi RSV007 berhasil dibuat: Maria Garcia -> kamar 302 (Suite), 2 malam, estimasi Rp2.700.000.\n  ~~ MENU 3 - TRANSAKSI RESERVASI (Relasi) ditampilkan kembali ~~\n  Pilihan: 3\n  Kode Reservasi: RSV007\n\n==================================================\n              STRUK CHECK-OUT HOTEL\n==================================================\n Kode Reservasi   : RSV007\n Tamu             : Maria Garcia (T005)\n Status Member    : Member\n Kamar            : 302 - Suite (Lantai 3)\n Check-In         : 28-02-2028\n Check-Out        : 01-03-2028\n Lama Menginap    : 2 malam\n--------------------------------------------------\n Harga/Malam      :      Rp1.350.000\n Subtotal         :      Rp2.700.000\n Diskon Member 15%:       -Rp405.000\n--------------------------------------------------\n TOTAL BAYAR      :      Rp2.295.000\n==================================================\n Status: Booked -> Checked-Out"
+ },
+ {
+  "id": "23_reschedule",
+  "file": "docs/assets/shot_23_reschedule.png",
+  "judul": "Menu 3.6 - Ubah jadwal (reschedule)",
+  "w": 1344,
+  "h": 414,
+  "baris": 8,
+  "teks": "  Pilihan: 6\n  Kode Reservasi: RSV004\n  Jadwal saat ini: 10-12-2026 s.d. 12-12-2026 (Booked)\n  Check-In baru  (YYYYMMDD): 20261215\n  Check-Out baru (YYYYMMDD): 20261218\n  - Node BST lama 20261210 dihapus (kasus: Daun)\n  - Node BST baru 20261215 disisipkan ulang\n  [OK] Jadwal RSV004 diubah: 10-12-2026 s.d. 12-12-2026  ->  15-12-2026 s.d. 18-12-2026 (3 malam)."
+ },
+ {
+  "id": "24_reschedule_tolak",
+  "file": "docs/assets/shot_24_reschedule_tolak.png",
+  "judul": "Menu 3.6 - Reschedule tamu Checked-In",
+  "w": 1344,
+  "h": 346,
+  "baris": 6,
+  "teks": "  Pilihan: 6\n  Kode Reservasi: RSV002\n  Jadwal saat ini: 03-12-2026 s.d. 06-12-2026 (Checked-In)\n  Check-In baru  (YYYYMMDD): 20261204\n  Check-Out baru (YYYYMMDD): 20261208\n  [X] Tamu sudah Checked-In: hanya tanggal check-out yang dapat diubah (check-in tetap 03-12-2026)."
+ },
+ {
+  "id": "25_inorder_setelah",
+  "file": "docs/assets/shot_25_inorder_setelah.png",
+  "judul": "Menu 4.1 - In-order setelah reschedule",
+  "w": 1344,
+  "h": 516,
+  "baris": 12,
+  "teks": "  Pilihan: 1\n  In-Order:\n------------------------------------------------------------------\nCheck-In      Kode        ID Tamu   Kamar     Check-Out     Key\n------------------------------------------------------------------\n20-11-2026    RSV006      T003      101       23-11-2026    20261120\n28-11-2026    RSV003      T003      301       02-12-2026    20261128\n01-12-2026    RSV001      T001      101       04-12-2026    20261201\n01-12-2026    RSV005      T004      102       03-12-2026    20261201\n03-12-2026    RSV002      T002      201       06-12-2026    20261203\n15-12-2026    RSV004      T001      202       18-12-2026    20261215\n------------------------------------------------------------------"
+ },
+ {
+  "id": "26_hapus_bst",
+  "file": "docs/assets/shot_26_hapus_bst.png",
+  "judul": "Menu 3.4 - Hapus node BST (3 kasus)",
+  "w": 1344,
+  "h": 584,
+  "baris": 14,
+  "teks": "  Pilihan: 4\n  Kode Reservasi yang dibatalkan: RSV001\n  - Node BST 20261201 (RSV001) kasus hapus: Dua Anak\n  [OK] Reservasi RSV001 dihapus dari MLL dan BST.\n  ~~ MENU 3 - TRANSAKSI RESERVASI (Relasi) ditampilkan kembali ~~\n  Pilihan: 4\n  Kode Reservasi yang dibatalkan: RSV003\n  - Node BST 20261128 (RSV003) kasus hapus: Satu Anak\n  [OK] Reservasi RSV003 dihapus dari MLL dan BST.\n  ~~ MENU 3 - TRANSAKSI RESERVASI (Relasi) ditampilkan kembali ~~\n  Pilihan: 4\n  Kode Reservasi yang dibatalkan: RSV006\n  - Node BST 20261120 (RSV006) kasus hapus: Daun\n  [OK] Reservasi RSV006 dihapus dari MLL dan BST."
+ },
+ {
+  "id": "27_bst_setelah_hapus",
+  "file": "docs/assets/shot_27_bst_setelah_hapus.png",
+  "judul": "Menu 4.5 - BST setelah penghapusan",
+  "w": 1344,
+  "h": 448,
+  "baris": 10,
+  "teks": "  Pilihan: 5\n  Check-in paling awal (Min) : 01-12-2026 (RSV005)\n  Check-in paling akhir (Max): 10-12-2026 (RSV004)\n  Tinggi pohon (level)       : 3\n  Jumlah node                : 3\n\n  Bentuk pohon (diputar 90 derajat, kanan di atas):\n                                                            20261210 (RSV004)\n                                        20261203 (RSV002)\n                    20261201 (RSV005)"
+ },
+ {
+  "id": "28_laporan",
+  "file": "docs/assets/shot_28_laporan.png",
+  "judul": "Menu 5.4 - Laporan statistik hotel",
+  "w": 1344,
+  "h": 1366,
+  "baris": 37,
+  "teks": "  Pilihan: 4\n==========================================================================\n                    LAPORAN STATISTIK HOTEL\n==========================================================================\n\n  [1] TIPE KAMAR PALING SERING DIPESAN\n  ------------------------------------\n  Tipe          Jml Kamar   Jml Pesan\n  ------------------------------------\n  Standard      2           3\n  Deluxe        2           2\n  Suite         2           1\n  ------------------------------------\n  >> Terlaris: Standard (3 kali dipesan)\n\n  [2] TAMU DENGAN TOTAL MALAM MENGINAP TERBANYAK\n  --------------------------------------------------------\n  ID      Nama                  Jml Reservasi Total Malam\n  --------------------------------------------------------\n  T005    Maria Garcia          0             0\n  T004    Kenji Tanaka          1             2\n  T003    Budi Santoso          2             7\n  T002    Sarah Johnson         1             3\n  T001    Andi Pratama          2             5\n  --------------------------------------------------------\n  >> Terbanyak: Budi Santoso (T003) - 7 malam\n\n  [3] TINGKAT OKUPANSI KAMAR PER LANTAI (reservasi aktif: Booked/Checked-In)\n  ----------------------------------------------------------------------\n  Lantai  Total   Terisi  Okupansi  Grafik\n  ----------------------------------------------------------------------\n  1       2       2        100.0%   [####################]\n  2       2       2        100.0%   [####################]\n  3       2       1         50.0%   [##########..........]\n  ----------------------------------------------------------------------\n  >> Okupansi total hotel: 5/6 kamar (83.3%)\n=========================================================================="
+ },
+ {
+  "id": "29_validasi_input",
+  "file": "docs/assets/shot_29_validasi_input.png",
+  "judul": "Validasi input menu",
+  "w": 1344,
+  "h": 448,
+  "baris": 10,
+  "teks": "  Pilihan: abc\n  [!] Input harus berupa bilangan bulat.\n  Pilihan: 9\n  [!] Pilihan tidak tersedia.\n  ~~ MENU UTAMA ditampilkan kembali ~~\n  Pilihan: 1\n  ~~ MENU 1 - KELOLA DATA TAMU (Parent) ditampilkan kembali ~~\n  Pilihan: abc\n  [!] Input harus berupa bilangan bulat.\n  Pilihan: "
+ }
+]

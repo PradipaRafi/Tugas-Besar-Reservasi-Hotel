@@ -1,0 +1,27 @@
+# Skenario 02 - Buat reservasi: bentrok, saran upgrade (diterima), saran tipe sama (ditolak),
+#               validasi tamu/kamar/tanggal, batas rentang [in, out), tanpa alternatif
+Kode reservasi otomatis : RSV007
+[!] BENTROK: kamar 101 (Standard)
+RSV001 oleh Andi Pratama (01-12-2026 s.d. 04-12-2026, Booked)
+202     Deluxe    2       Rp650.000       UPGRADE
+Saran terbaik: kamar 202 (Deluxe)
+[OK] Reservasi RSV007 berhasil dibuat: Sarah Johnson -> kamar 202 (Deluxe), 3 malam, estimasi Rp1.950.000.
+[!] BENTROK: kamar 301 (Suite)
+RSV003 oleh Budi Santoso
+302     Suite     3       Rp1.350.000     Tipe sama
+Saran terbaik: kamar 302 (Suite)
+Reservasi dibatalkan oleh pengguna.
+[X] Tamu dengan ID 'T999' tidak ditemukan.
+[X] Kamar nomor '999' tidak ditemukan.
+[X] Tanggal tidak valid. Pastikan format YYYYMMDD dan check-out > check-in.
+# check-in 02-12 tepat saat RSV003 check-out 02-12 -> TIDAK bentrok (interval setengah terbuka)
+[OK] Reservasi RSV008 berhasil dibuat: Maria Garcia -> kamar 301 (Suite), 2 malam, estimasi Rp2.400.000.
+[OK] Reservasi RSV009 berhasil dibuat: Andi Pratama -> kamar 302 (Suite), 1 malam, estimasi Rp1.350.000.
+[!] BENTROK: kamar 301 (Suite)
+RSV008 oleh Maria Garcia
+(tidak ada kamar tipe sama / satu tingkat di atasnya yang kosong)
+Reservasi tidak dapat dibuat: tidak ada kamar alternatif.
+RSV009   T001    Andi Pratama
+RSV008   T005    Maria Garcia
+RSV007   T002    Sarah Johnson
+!RSV010

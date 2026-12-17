@@ -1,0 +1,87 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 5
+
+============================================================
+  MENU 5 - LAPORAN & STATISTIK HOTEL
+============================================================
+  1. Tipe Kamar Terlaris
+  2. Tamu dengan Total Malam Terbanyak
+  3. Okupansi Kamar per Lantai
+  4. Laporan Lengkap
+  0. Kembali
+  Pilihan: 4
+==========================================================================
+                    LAPORAN STATISTIK HOTEL
+==========================================================================
+
+  [1] TIPE KAMAR PALING SERING DIPESAN
+  ------------------------------------
+  Tipe          Jml Kamar   Jml Pesan
+  ------------------------------------
+  Standard      2           3
+  Deluxe        2           2
+  Suite         2           1
+  ------------------------------------
+  >> Terlaris: Standard (3 kali dipesan)
+
+  [2] TAMU DENGAN TOTAL MALAM MENGINAP TERBANYAK
+  --------------------------------------------------------
+  ID      Nama                  Jml Reservasi Total Malam
+  --------------------------------------------------------
+  T005    Maria Garcia          0             0
+  T004    Kenji Tanaka          1             2
+  T003    Budi Santoso          2             7
+  T002    Sarah Johnson         1             3
+  T001    Andi Pratama          2             5
+  --------------------------------------------------------
+  >> Terbanyak: Budi Santoso (T003) - 7 malam
+
+  [3] TINGKAT OKUPANSI KAMAR PER LANTAI (reservasi aktif: Booked/Checked-In)
+  ----------------------------------------------------------------------
+  Lantai  Total   Terisi  Okupansi  Grafik
+  ----------------------------------------------------------------------
+  1       2       2        100.0%   [####################]
+  2       2       2        100.0%   [####################]
+  3       2       1         50.0%   [##########..........]
+  ----------------------------------------------------------------------
+  >> Okupansi total hotel: 5/6 kamar (83.3%)
+==========================================================================
+
+============================================================
+  MENU 5 - LAPORAN & STATISTIK HOTEL
+============================================================
+  1. Tipe Kamar Terlaris
+  2. Tamu dengan Total Malam Terbanyak
+  3. Okupansi Kamar per Lantai
+  4. Laporan Lengkap
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

@@ -1,0 +1,93 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 3
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 1
+  Kode reservasi otomatis : RSV007
+  ID Tamu                 : T005
+  Nomor Kamar             : 302
+  Tgl Check-In (YYYYMMDD) : 20280228
+  Tgl Check-Out(YYYYMMDD) : 20280301
+  [OK] Reservasi RSV007 berhasil dibuat: Maria Garcia -> kamar 302 (Suite), 2 malam, estimasi Rp2.700.000.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 3
+  Kode Reservasi: RSV007
+
+==================================================
+              STRUK CHECK-OUT HOTEL
+==================================================
+ Kode Reservasi   : RSV007
+ Tamu             : Maria Garcia (T005)
+ Status Member    : Member
+ Kamar            : 302 - Suite (Lantai 3)
+ Check-In         : 28-02-2028
+ Check-Out        : 01-03-2028
+ Lama Menginap    : 2 malam
+--------------------------------------------------
+ Harga/Malam      :      Rp1.350.000
+ Subtotal         :      Rp2.700.000
+ Diskon Member 15%:       -Rp405.000
+--------------------------------------------------
+ TOTAL BAYAR      :      Rp2.295.000
+==================================================
+ Status: Booked -> Checked-Out
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

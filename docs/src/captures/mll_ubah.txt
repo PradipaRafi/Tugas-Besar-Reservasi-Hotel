@@ -1,0 +1,108 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 1
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 7
+  ID Tamu yang diubah: T004
+  (kosongkan input untuk mempertahankan data lama)
+  Nama [Kenji Tanaka]: Kenji Tanaka Jr
+  Kewarganegaraan [Jepang]: 
+  Member y/n [n]: y
+  [OK] Data tamu T004 diperbarui: Kenji Tanaka Jr | Jepang | Member
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 2
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 8
+  Nomor Kamar yang diubah: 302
+  (kosongkan input untuk mempertahankan data lama)
+  Tipe 1=Standard 2=Deluxe 3=Suite [Suite]: 
+  Harga per malam [1350000]: 1500000
+  Lantai [3]: 
+  [OK] Kamar 302 diperbarui: Suite | Rp1.500.000 | Lantai 3
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

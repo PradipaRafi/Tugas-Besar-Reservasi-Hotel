@@ -1,0 +1,178 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 1
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 3
+  ID Tamu yang dicari: T003
+  [OK] Ditemukan:
+    ID              : T003
+    Nama            : Budi Santoso
+    Kewarganegaraan : Indonesia
+    Status          : Member
+    Jml Reservasi   : 2
+    Jml Kamar Unik  : 2
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 5
+  ID Tamu: T001
+  [OK] Andi Pratama memesan 2 kamar berbeda dalam 2 reservasi.
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 2
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 3
+  Nomor Kamar yang dicari: 202
+  [OK] Ditemukan:
+    Nomor          : 202
+    Tipe           : Deluxe
+    Harga/Malam    : Rp650.000
+    Lantai         : 2
+    Status Saat Ini: Ada reservasi aktif
+    Jml Reservasi  : 1
+    Jml Tamu Unik  : 1
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 5
+  Nomor Kamar: 101
+  [OK] Kamar 101 dipesan oleh 2 tamu berbeda dalam 2 reservasi.
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 6
+  ID Tamu    : T001
+  Nomor Kamar: 202
+  [OK] YA - Andi Pratama BERELASI dengan kamar 202.
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 6
+  ID Tamu    : T001
+  Nomor Kamar: 301
+  [OK] TIDAK - Andi Pratama tidak memiliki reservasi di kamar 301.
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

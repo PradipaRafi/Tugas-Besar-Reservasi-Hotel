@@ -1,0 +1,17 @@
+# Skenario 08 - Validasi input (non-angka, pilihan salah, tanggal tak valid, kabisat),
+#               lintas tahun, dan EOF di tengah menu (program harus keluar dengan rapi)
+[!] Input harus berupa bilangan bulat.
+[!] Pilihan tidak tersedia.
+[!] Pilihan tidak tersedia.
+MENU 1 - KELOLA DATA TAMU
+[!] Input harus berupa bilangan bulat.
+MENU 3 - TRANSAKSI RESERVASI
+# 30-12-2026 -> 02-01-2027 melewati pergantian tahun = 3 malam
+[OK] Reservasi RSV007 berhasil dibuat: Sarah Johnson -> kamar 202 (Deluxe), 3 malam, estimasi Rp1.950.000.
+# 20261332 (bulan 13), 20260230 (30 Feb), 19000229 (1900 bukan kabisat) ditolak
+[!] Tanggal tidak valid. Gunakan format YYYYMMDD
+[!] Tanggal tidak valid. Gunakan format YYYYMMDD
+[!] Tanggal tidak valid. Gunakan format YYYYMMDD
+[OK] Reservasi RSV008 berhasil dibuat: Andi Pratama -> kamar 101 (Standard), 1 malam, estimasi Rp350.000.
+Seluruh memori MLL & BST telah dibebaskan.
+Terima kasih telah menggunakan Sistem Reservasi Hotel.

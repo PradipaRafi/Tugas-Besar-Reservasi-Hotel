@@ -1,0 +1,112 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 4
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 1
+  In-Order:
+------------------------------------------------------------------
+Check-In      Kode        ID Tamu   Kamar     Check-Out     Key
+------------------------------------------------------------------
+20-11-2026    RSV006      T003      101       23-11-2026    20261120
+28-11-2026    RSV003      T003      301       02-12-2026    20261128
+01-12-2026    RSV001      T001      101       04-12-2026    20261201
+01-12-2026    RSV005      T004      102       03-12-2026    20261201
+03-12-2026    RSV002      T002      201       06-12-2026    20261203
+10-12-2026    RSV004      T001      202       12-12-2026    20261210
+------------------------------------------------------------------
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 2
+  Pre-Order:
+------------------------------------------------------------------
+Check-In      Kode        ID Tamu   Kamar     Check-Out     Key
+------------------------------------------------------------------
+01-12-2026    RSV001      T001      101       04-12-2026    20261201
+28-11-2026    RSV003      T003      301       02-12-2026    20261128
+20-11-2026    RSV006      T003      101       23-11-2026    20261120
+03-12-2026    RSV002      T002      201       06-12-2026    20261203
+01-12-2026    RSV005      T004      102       03-12-2026    20261201
+10-12-2026    RSV004      T001      202       12-12-2026    20261210
+------------------------------------------------------------------
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 3
+  Post-Order:
+------------------------------------------------------------------
+Check-In      Kode        ID Tamu   Kamar     Check-Out     Key
+------------------------------------------------------------------
+20-11-2026    RSV006      T003      101       23-11-2026    20261120
+28-11-2026    RSV003      T003      301       02-12-2026    20261128
+01-12-2026    RSV005      T004      102       03-12-2026    20261201
+10-12-2026    RSV004      T001      202       12-12-2026    20261210
+03-12-2026    RSV002      T002      201       06-12-2026    20261203
+01-12-2026    RSV001      T001      101       04-12-2026    20261201
+------------------------------------------------------------------
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

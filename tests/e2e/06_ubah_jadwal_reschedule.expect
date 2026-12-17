@@ -1,0 +1,26 @@
+# Skenario 06 - Ubah jadwal (reschedule): posisi node BST ikut pindah, cek bentrok,
+#               aturan Checked-In, penolakan Checked-Out
+[OK] Reservasi RSV007 berhasil dibuat: Sarah Johnson -> kamar 101 (Standard), 2 malam
+Jadwal saat ini: 10-12-2026 s.d. 12-12-2026 (Booked)
+Node BST lama 20261210 dihapus (kasus: Satu Anak)
+Node BST baru 20261215 disisipkan ulang
+[OK] Jadwal RSV004 diubah: 10-12-2026 s.d. 12-12-2026  ->  15-12-2026 s.d. 18-12-2026 (3 malam).
+[!] BENTROK: kamar 101 sudah dipesan pada rentang baru:
+RSV001 oleh Andi Pratama
+Node BST lama 20261201 dihapus (kasus: Dua Anak)
+[OK] Jadwal RSV001 diubah: 01-12-2026 s.d. 04-12-2026  ->  28-11-2026 s.d. 30-11-2026 (2 malam).
+[X] Tamu sudah Checked-In: hanya tanggal check-out yang dapat diubah (check-in tetap 03-12-2026).
+Node BST lama 20261203 dihapus (kasus: Satu Anak)
+[OK] Jadwal RSV002 diubah: 03-12-2026 s.d. 06-12-2026  ->  03-12-2026 s.d. 08-12-2026 (5 malam).
+[X] Reservasi RSV006 sudah Checked-Out, jadwal tidak dapat diubah.
+[X] Reservasi 'RSV999' tidak ditemukan.
+# in-order tetap terurut; RSV001 (key baru 20261128) = kembaran RSV003 -> di subtree kanan RSV003
+In-Order:
+RSV006
+RSV003
+RSV001
+RSV005
+RSV002
+RSV007
+RSV004
+[OK] 2 reservasi check-in pada 28-11-2026.

@@ -1,0 +1,89 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 4
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 4
+  Dari tanggal   (YYYYMMDD): 20261201
+  Sampai tanggal (YYYYMMDD): 20261205
+
+  Check-in dalam rentang 01-12-2026 s.d. 05-12-2026 (penelusuran BST):
+-----------------------------------------------------------------------------------------
+Check-In    Kode     ID     Nama Tamu           Kamar  Tipe      Check-Out   Status      
+-----------------------------------------------------------------------------------------
+01-12-2026  RSV001   T001   Andi Pratama        101    Standard  04-12-2026  Booked      
+01-12-2026  RSV005   T004   Kenji Tanaka        102    Standard  03-12-2026  Booked      
+03-12-2026  RSV002   T002   Sarah Johnson       201    Deluxe    06-12-2026  Checked-In  
+-----------------------------------------------------------------------------------------
+  Total: 3 reservasi.
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 4
+  Dari tanggal   (YYYYMMDD): 20270101
+  Sampai tanggal (YYYYMMDD): 20270131
+
+  Check-in dalam rentang 01-01-2027 s.d. 31-01-2027 (penelusuran BST):
+-----------------------------------------------------------------------------------------
+Check-In    Kode     ID     Nama Tamu           Kamar  Tipe      Check-Out   Status      
+-----------------------------------------------------------------------------------------
+  (tidak ada tamu yang check-in pada rentang tersebut)
+-----------------------------------------------------------------------------------------
+  Total: 0 reservasi.
+
+============================================================
+  MENU 4 - JADWAL & PENELUSURAN BST (key: tgl check-in)
+============================================================
+  1. Traversal In-Order (terurut tanggal)
+  2. Traversal Pre-Order
+  3. Traversal Post-Order
+  4. Cari Check-In pada Rentang Tanggal
+  5. Statistik BST (Min, Max, Tinggi, Jumlah Node)
+  6. Cari Reservasi berdasarkan Tanggal Check-In
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

@@ -1,0 +1,158 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 1
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 2
+  ID Tamu yang dihapus: T003
+  [OK] Tamu Budi Santoso (T003) dihapus beserta 2 relasi reservasi dan 2 node BST.
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 4
+==============================================================================
+ [T005] Maria Garcia (Spanyol) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   (belum memesan kamar)
+==============================================================================
+ [T004] Kenji Tanaka (Jepang) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV005   102    Standard  1       01-12-2026  03-12-2026  Booked      
+==============================================================================
+ [T002] Sarah Johnson (Australia) - Non-Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV002   201    Deluxe    2       03-12-2026  06-12-2026  Checked-In  
+==============================================================================
+ [T001] Andi Pratama (Indonesia) - Member
+------------------------------------------------------------------------------
+   Kode     Kamar  Tipe      Lantai  Check-In    Check-Out   Status      
+   RSV004   202    Deluxe    2       10-12-2026  12-12-2026  Booked      
+   RSV001   101    Standard  1       01-12-2026  04-12-2026  Booked      
+==============================================================================
+
+============================================================
+  MENU 1 - KELOLA DATA TAMU (Parent)
+============================================================
+  1. Tambah Tamu (insertFirst)
+  2. Hapus Tamu beserta Relasi
+  3. Cari Tamu
+  4. Tampilkan Semua Tamu & Kamarnya
+  5. Hitung Kamar per Tamu
+  6. Tampilkan Daftar Tamu (tabel)
+  7. Ubah Data Tamu
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 2
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 2
+  Nomor Kamar yang dihapus: 101
+  [OK] Kamar 101 dihapus beserta 1 relasi reservasi dan 1 node BST.
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 7
+--------------------------------------------------------
+No  Nomor     Tipe        Harga/Malam       Lantai  
+--------------------------------------------------------
+1   102       Standard    Rp350.000         1       
+2   201       Deluxe      Rp600.000         2       
+3   202       Deluxe      Rp650.000         2       
+4   301       Suite       Rp1.200.000       3       
+5   302       Suite       Rp1.350.000       3       
+--------------------------------------------------------
+
+============================================================
+  MENU 2 - KELOLA DATA KAMAR (Child)
+============================================================
+  1. Tambah Kamar (insertLast)
+  2. Hapus Kamar beserta Relasi
+  3. Cari Kamar
+  4. Tampilkan Semua Kamar & Tamunya
+  5. Hitung Tamu per Kamar
+  6. Cek Relasi Tamu-Kamar
+  7. Tampilkan Daftar Kamar (tabel)
+  8. Ubah Data Kamar
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

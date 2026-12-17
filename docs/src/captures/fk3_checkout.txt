@@ -1,0 +1,135 @@
+
+************************************************************
+   SISTEM RESERVASI KAMAR HOTEL  -  Tubes Struktur Data
+   Topik 13 | MLL-02 (Tamu-Reservasi-Kamar) + BST Check-In
+************************************************************
+   Data awal: 5 tamu, 6 kamar, 6 reservasi telah dimuat.
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 3
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 2
+  Kode Reservasi: RSV004
+  [OK] Andi Pratama berhasil check-in ke kamar 202.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 3
+  Kode Reservasi: RSV001
+
+==================================================
+              STRUK CHECK-OUT HOTEL
+==================================================
+ Kode Reservasi   : RSV001
+ Tamu             : Andi Pratama (T001)
+ Status Member    : Member
+ Kamar            : 101 - Standard (Lantai 1)
+ Check-In         : 01-12-2026
+ Check-Out        : 04-12-2026
+ Lama Menginap    : 3 malam
+--------------------------------------------------
+ Harga/Malam      :        Rp350.000
+ Subtotal         :      Rp1.050.000
+ Diskon Member 15%:       -Rp157.500
+--------------------------------------------------
+ TOTAL BAYAR      :        Rp892.500
+==================================================
+ Status: Booked -> Checked-Out
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 3
+  Kode Reservasi: RSV002
+
+==================================================
+              STRUK CHECK-OUT HOTEL
+==================================================
+ Kode Reservasi   : RSV002
+ Tamu             : Sarah Johnson (T002)
+ Status Member    : Non-Member
+ Kamar            : 201 - Deluxe (Lantai 2)
+ Check-In         : 03-12-2026
+ Check-Out        : 06-12-2026
+ Lama Menginap    : 3 malam
+--------------------------------------------------
+ Harga/Malam      :        Rp600.000
+ Subtotal         :      Rp1.800.000
+ Diskon           :              Rp0  (bukan member)
+--------------------------------------------------
+ TOTAL BAYAR      :      Rp1.800.000
+==================================================
+ Status: Checked-In -> Checked-Out
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 3
+  Kode Reservasi: RSV001
+  [X] Reservasi RSV001 sudah Checked-Out sebelumnya.
+
+============================================================
+  MENU 3 - TRANSAKSI RESERVASI (Relasi)
+============================================================
+  1. Buat Reservasi Baru (cek bentrok + saran upgrade)
+  2. Proses Check-In
+  3. Proses Check-Out (+ diskon member 15%)
+  4. Batalkan / Hapus Reservasi
+  5. Tampilkan Semua Reservasi
+  6. Ubah Jadwal Reservasi (reschedule)
+  0. Kembali
+  Pilihan: 0
+
+============================================================
+  MENU UTAMA
+============================================================
+  1. Kelola Data Tamu
+  2. Kelola Data Kamar
+  3. Transaksi Reservasi
+  4. Jadwal & Penelusuran BST
+  5. Laporan & Statistik Hotel
+  0. Keluar Program
+  Pilihan: 0
+
+  Seluruh memori MLL & BST telah dibebaskan.
+  Terima kasih telah menggunakan Sistem Reservasi Hotel.

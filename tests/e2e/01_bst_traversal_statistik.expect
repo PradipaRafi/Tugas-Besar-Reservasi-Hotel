@@ -1,0 +1,45 @@
+# Skenario 01 - Traversal BST, statistik, pencarian key kembar, rentang check-in
+# Format: setiap baris harus muncul BERURUTAN di output; '!' = tidak boleh muncul setelah posisi itu
+In-Order:
+RSV006
+RSV003
+RSV001
+RSV005
+RSV002
+RSV004
+Pre-Order:
+RSV001
+RSV003
+RSV006
+RSV002
+RSV005
+RSV004
+Post-Order:
+RSV006
+RSV003
+RSV005
+RSV004
+RSV002
+RSV001
+Check-in paling awal (Min) : 20-11-2026 (RSV006)
+Check-in paling akhir (Max): 10-12-2026 (RSV004)
+Tinggi pohon (level)       : 3
+Jumlah node                : 6
+# key kembar 20261201: RSV001 (root) dan RSV005 (subtree kanan)
+[OK] 2 reservasi check-in pada 01-12-2026.
+[X] Tidak ada reservasi dengan check-in 25-12-2026.
+Check-in dalam rentang 01-12-2026 s.d. 05-12-2026
+RSV001
+RSV005
+RSV002
+Total: 3 reservasi.
+# input terbalik (tglAwal > tglAkhir) ditukar otomatis
+Check-in dalam rentang 28-11-2026 s.d. 05-12-2026
+RSV003
+RSV001
+RSV005
+RSV002
+Total: 4 reservasi.
+(tidak ada tamu yang check-in pada rentang tersebut)
+Total: 0 reservasi.
+Seluruh memori MLL & BST telah dibebaskan.

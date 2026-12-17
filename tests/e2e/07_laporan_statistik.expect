@@ -1,0 +1,18 @@
+# Skenario 07 - Laporan: tipe terlaris, tamu malam terbanyak, okupansi per lantai (sebelum & sesudah check-out)
+Standard      2           3
+Deluxe        2           2
+Suite         2           1
+>> Terlaris: Standard (3 kali dipesan)
+# T003: RSV003 (28-11 -> 02-12 = 4 malam, melewati akhir bulan) + RSV006 (3 malam) = 7
+T003    Budi Santoso          2             7
+>> Terbanyak: Budi Santoso (T003) - 7 malam
+1       2       2        100.0%
+2       2       2        100.0%
+3       2       1         50.0%
+>> Okupansi total hotel: 5/6 kamar (83.3%)
+TOTAL BAYAR
+# setelah RSV005 (kamar 102) check-out, okupansi lantai 1 turun
+1       2       1         50.0%
+>> Okupansi total hotel: 4/6 kamar (66.7%)
+LAPORAN STATISTIK HOTEL
+>> Terlaris: Standard (3 kali dipesan)
